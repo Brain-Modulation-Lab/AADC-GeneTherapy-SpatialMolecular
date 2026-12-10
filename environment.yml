@@ -1,0 +1,18 @@
+name: aadc-gene-therapy
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - pandas>=2.2
+  - numpy>=2.1
+  - scipy>=1.15
+  - matplotlib>=3.9
+  - seaborn>=0.13
+  - openpyxl>=3.1
+  - scikit-learn>=1.2
+  - statsmodels>=0.14
+  - patsy>=0.5
+  - pillow>=10.0
+  - pip
+  - pip:
+      - pingouin>=0.6

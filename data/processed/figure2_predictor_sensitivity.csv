@@ -1,0 +1,25 @@
+nucleus,predictor_variant,predictor_key,is_primary,n,bivariate_r,bivariate_p,partial_r,partial_p,significant_partial
+SNc,"Volume Overlap (%, no dose weighting)",vol_overlap,False,38,0.18891261036662493,0.255999002655478,0.12287499924763143,0.4887430858664257,False
+SNc,Effective Dose (Volume Overlap x Dose / Vd),effdose_reached,True,38,0.35419630156472265,0.02912770088155177,0.4592173017309056,0.006295701021684425,True
+SNc,Effective Dose (Volume Overlap x Concentration),effdose_conc,False,38,0.33431823356234913,0.04022019954577019,0.3359809452680063,0.05205193016323103,False
+VTA,"Volume Overlap (%, no dose weighting)",vol_overlap,False,38,0.34962230284434487,0.031425650016279554,0.44190267396075694,0.008881685738303178,True
+VTA,Effective Dose (Volume Overlap x Dose / Vd),effdose_reached,True,38,0.38262702329591514,0.01774520472171057,0.5560604523402367,0.0006388209567835663,True
+VTA,Effective Dose (Volume Overlap x Concentration),effdose_conc,False,38,0.3504411585953482,0.031003663051782142,0.47432272365610323,0.004595579111490762,True
+Dopaminergic system,"Volume Overlap (%, no dose weighting)",vol_overlap,False,38,0.3104278367436262,0.05784884595162001,0.41214856327184546,0.01543175474246821,True
+Dopaminergic system,Effective Dose (Volume Overlap x Dose / Vd),effdose_reached,True,38,0.3660137870664186,0.023824330273131376,0.4834411067382329,0.00377425534708712,True
+Dopaminergic system,Effective Dose (Volume Overlap x Concentration),effdose_conc,False,38,0.38614728088412303,0.016640363447673136,0.45374875516316926,0.00703174419070829,True
+DR,"Volume Overlap (%, no dose weighting)",vol_overlap,False,38,0.2273029049176268,0.169931309797419,0.2016441529430184,0.2527924791247223,False
+DR,Effective Dose (Volume Overlap x Dose / Vd),effdose_reached,True,38,0.2273029049176268,0.169931309797419,0.2016441529430184,0.2527924791247223,False
+DR,Effective Dose (Volume Overlap x Concentration),effdose_conc,False,38,0.2273029049176268,0.169931309797419,0.2016441529430184,0.2527924791247223,False
+GPi,"Volume Overlap (%, no dose weighting)",vol_overlap,False,38,0.060461964796743775,0.7184042727882772,0.1174407604442869,0.5083095165739664,False
+GPi,Effective Dose (Volume Overlap x Dose / Vd),effdose_reached,True,38,0.08525390015273077,0.6108133621454002,0.13589317691928215,0.4434900330226099,False
+GPi,Effective Dose (Volume Overlap x Concentration),effdose_conc,False,38,0.08525390015273077,0.6108133621454002,0.13589317691928215,0.4434900330226099,False
+RN,"Volume Overlap (%, no dose weighting)",vol_overlap,False,38,0.11240013402684591,0.5016669582189591,0.005665749109612335,0.9746305931217936,False
+RN,Effective Dose (Volume Overlap x Dose / Vd),effdose_reached,True,38,0.2454853949583402,0.13739511463159215,0.20954559024832006,0.23427897691611294,False
+RN,Effective Dose (Volume Overlap x Concentration),effdose_conc,False,38,0.18791726399619713,0.2585586881967663,0.06822224717313159,0.7014466451989504,False
+SNr,"Volume Overlap (%, no dose weighting)",vol_overlap,False,38,-0.06444906444906445,0.7006677237000186,-0.2013352280661195,0.25353547125429315,False
+SNr,Effective Dose (Volume Overlap x Dose / Vd),effdose_reached,True,38,0.2123864755443703,0.2004865607426111,0.2909825641620803,0.0950005106252527,False
+SNr,Effective Dose (Volume Overlap x Concentration),effdose_conc,False,38,0.2123864755443703,0.2004865607426111,0.1723823849240771,0.3296197741831388,False
+STN,"Volume Overlap (%, no dose weighting)",vol_overlap,False,38,-0.14935988620199148,0.3707900503570787,-0.18846138625767275,0.2857881649673482,False
+STN,Effective Dose (Volume Overlap x Dose / Vd),effdose_reached,True,38,0.15833242149031623,0.34240219159838825,0.2086426722259473,0.2363469495999058,False
+STN,Effective Dose (Volume Overlap x Concentration),effdose_conc,False,38,0.054163475216106795,0.7467181304516493,0.026319086868753064,0.882539701950964,False

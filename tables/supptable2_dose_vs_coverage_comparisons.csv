@@ -1,0 +1,6 @@
+Comparison,Description,Method,N,P_value,Significance,Note
+M0 vs M1,Dose beyond covariates,Partial Spearman correlation,38,0.001456321690209943,**,Nominal (unadjusted)
+M2 vs M3,Dose beyond separate SNc+VTA coverage,Partial Spearman correlation,38,0.0032556827098955844,**,Nominal (unadjusted)
+M2b vs M3b,Dose beyond combined coverage,Partial Spearman correlation,38,0.004067066503167537,**,Nominal (unadjusted)
+M1 vs M3,SNc+VTA coverage jointly beyond dose,Nested F-test (rank-based OLS),38,0.04988531583802369,*,Nominal (unadjusted)
+M1 vs M3b,Combined coverage beyond dose,Partial Spearman correlation,38,0.04217273350764106,*,Nominal (unadjusted)
